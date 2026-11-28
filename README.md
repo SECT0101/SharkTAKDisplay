@@ -14,6 +14,12 @@ The layout follows the official [hak5/sharkjackdisplay-payloads](https://github.
 
 ---
 
+## On the TAK map
+
+<p align="center"><img src="docs/atak-shark.jpg" width="49%" alt="ATAK: SHARK-1 survey marker with new-host markers and the survey summary in GeoChat (demo data)"> <img src="docs/wintak-shark.jpg" width="49%" alt="WinTAK: the same survey markers and summary in chat (demo data)"></p>
+
+ATAK (left) and WinTAK (right): the survey marker, the hosts it found (new ones in yellow) and the baseline summary in GeoChat. Real ATAK and WinTAK with demo data.
+
 ## Payloads
 
 | Payload | Category | Description |
